@@ -1,1 +1,1 @@
-alias:: cyb/oracle
+tags:: aip
